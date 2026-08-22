@@ -1,11 +1,6 @@
 # 🪙 Cofrinho de Moedas – Sistema de Gerenciamento de Moedas
 
-<img src='https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white'>
-<img src='https://img.shields.io/badge/version-1.0.0-blue?style=for-the-badge'>
-<img src='https://img.shields.io/badge/status-conclu%C3%ADdo-brightgreen?style=for-the-badge
-'>
-<img src='https://img.shields.io/badge/IDE-Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white'>
-<img src='https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge'>
+<p > <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/version-1.0.0-blue?style=for-the-badge" alt="Version"/> <img src="https://img.shields.io/badge/status-concluído-brightgreen?style=for-the-badge" alt="Status"/> <img src="https://img.shields.io/badge/IDE-Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" alt="IDE"/> <img src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge" alt="License"/> </p>
 
 ## 📖 Sobre o Projeto
 
